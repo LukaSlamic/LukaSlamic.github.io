@@ -1,0 +1,21 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: red;
+    color:red;
+}
+header {
+    background-color: red;
+    color: red;
+    text-align: center;
+    padding: 25px;
+}
+header h1 {
+    color: red;
+    font-size: 35px;
+    margin: 0;
+}
+
+header p {
+    margin: 10px;
+}
